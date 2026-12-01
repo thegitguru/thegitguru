@@ -153,8 +153,8 @@ Code is one way I build things. **Shayari** is the other. I write in Hindi and U
 
 <a href="https://github.com/thegitguru"><img src="https://img.shields.io/badge/GitHub-thegitguru-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://kvcl.xo.je"><img src="https://img.shields.io/badge/Portal-kvcl.xo.je-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portal" /></a>
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-0f172a?style=for-the-badge&logo=gmail&logoColor=f43f5e" alt="Email" /></a>
-<a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+<a href="mailto:aryanverma221007@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-0f172a?style=for-the-badge&logo=gmail&logoColor=f43f5e" alt="Email" /></a>
+<a href="https://linkedin.com/in/thegitguru"><img src="https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
 
 <br/><br/>
 
