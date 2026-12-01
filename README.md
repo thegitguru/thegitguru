@@ -99,10 +99,8 @@ I'm organizing **KVCL 2026**, a campus coding league at Mahatma Gandhi Kashi Vid
 | Project | What it does | Stack |
 |---|---|---|
 | 🌐 **[KVCL Portal](https://kvcl.xo.je)** | Registration & event portal for Kashi Vidyapith Coding League | `Web` `REST API` |
-| 🧰 **Project name** | One-line description of an offline-first utility or CLI tool | `Tech` `Tech` |
-| 🔌 **Project name** | One-line description of an IoT prototype | `Arduino` `C++` |
 
-> Replace the placeholder rows with your best repos, and pin the same ones on your profile.
+More projects landing here soon. Watch this space. 🚧
 
 ---
 
