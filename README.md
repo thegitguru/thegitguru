@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing SVG -->
 <a href="https://github.com/thegitguru">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+full-stack+web+apps+%26+REST+APIs;Organizing+Kashi+Vidyapeeth+Coding+League+(KVCL+2026);Crafting+clean+UI+with+dark-mode+minimalism;Writing+Hindi+%26+Urdu+poetry+between+commits" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+full-stack+web+apps+%26+REST+APIs;Organizing+Kashi+Vidyapith+Coding+League+(KVCL+2026);Crafting+clean+UI+with+dark-mode+minimalism;Writing+Hindi+%26+Urdu+poetry+between+commits" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -41,7 +41,7 @@
   "roles": ["Full-Stack Developer", "Hackathon Organizer", "Poet"],
   "current_focus": [
     "Full-Stack Web Engineering & REST APIs",
-    "Organizing Kashi Vidyapeeth Coding League (KVCL 2026)",
+    "Organizing Kashi Vidyapith Coding League (KVCL 2026)",
     "Offline-first utilities, CLI tools & automation scripts"
   ],
   "beyond_code": ["Hindi & Urdu Shayari", "Visual Storytelling", "IoT Prototyping"],
@@ -59,7 +59,7 @@
 <div align="center">
 
 <a href="https://kvcl.xo.je">
-  <img src="https://img.shields.io/badge/Kashi_Vidyapeeth_Coding_League-Visit_the_Portal_→-38bdf8?style=for-the-badge&labelColor=0f172a" alt="KVCL 2026" />
+  <img src="https://img.shields.io/badge/Kashi_Vidyapith_Coding_League-Visit_the_Portal_→-38bdf8?style=for-the-badge&labelColor=0f172a" alt="KVCL 2026" />
 </a>
 
 </div>
@@ -98,7 +98,7 @@ I'm organizing **KVCL 2026**, a campus coding league at Mahatma Gandhi Kashi Vid
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🌐 **[KVCL Portal](https://kvcl.xo.je)** | Registration & event portal for Kashi Vidyapeeth Coding League | `Web` `REST API` |
+| 🌐 **[KVCL Portal](https://kvcl.xo.je)** | Registration & event portal for Kashi Vidyapith Coding League | `Web` `REST API` |
 | 🧰 **Project name** | One-line description of an offline-first utility or CLI tool | `Tech` `Tech` |
 | 🔌 **Project name** | One-line description of an IoT prototype | `Arduino` `C++` |
 
@@ -110,8 +110,8 @@ I'm organizing **KVCL 2026**, a campus coding league at Mahatma Gandhi Kashi Vid
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=thegitguru&show_icons=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&ring_color=38bdf8&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thegitguru&layout=compact&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&langs_count=8" alt="Top languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thegitguru&theme=github_dark" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thegitguru&theme=github_dark" alt="Top languages" />
 
 <br/>
 
@@ -119,7 +119,7 @@ I'm organizing **KVCL 2026**, a campus coding league at Mahatma Gandhi Kashi Vid
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thegitguru&bg_color=0f172a&color=38bdf8&line=38bdf8&point=f8fafc&area=true&area_color=38bdf8&hide_border=true" alt="Activity graph" width="100%" />
+<img src="https://ghchart.rshah.org/38bdf8/thegitguru" alt="Contribution chart" width="100%" />
 
 </div>
 
