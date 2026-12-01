@@ -86,11 +86,9 @@ I'm organizing **KVCL 2026**, a campus coding league at Mahatma Gandhi Kashi Vid
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,figma,vercel,arduino&theme=dark" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,vercel,arduino&theme=dark" alt="Tools" />
 
 </div>
-
-> Adjust the icons to match what you actually use. The full icon list is at [skillicons.dev](https://skillicons.dev).
 
 ---
 
