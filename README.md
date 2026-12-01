@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing SVG -->
 <a href="https://github.com/thegitguru">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8¢er=true&vCenter=true&width=650&lines=Building+full-stack+web+apps+%26+REST+APIs;Organizing+Kashi+Vidyapeeth+Coding+League+(KVCL+2026);Crafting+clean+UI+with+dark-mode+minimalism;Writing+Hindi+%26+Urdu+poetry+between+commits" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8¢er=true&vCenter=true&width=650&lines=Building+full-stack+web+apps+%26+REST+APIs;Organizing+Kashi+Vidyapith+Coding+League+(KVCL+2026);Crafting+clean+UI+with+dark-mode+minimalism;Writing+Hindi+%26+Urdu+poetry+between+commits" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -30,7 +30,7 @@
   "education": "B.C.A. (2025–2028) @ Mahatma Gandhi Kashi Vidyapith",
   "current_focus": [
     "Full-Stack Web Engineering & REST APIs",
-    "Organizing Kashi Vidyapeeth Coding League (KVCL 2026)",
+    "Organizing Kashi Vidyapith Coding League (KVCL 2026)",
     "Offline-first utilities, CLI tools & automation scripts"
   ],
   "beyond_code": ["Hindi & Urdu Shayari", "Visual Storytelling", "IoT Prototyping"]
